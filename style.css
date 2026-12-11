@@ -1,20 +1,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --bg: #F6F4EF;
+  --bg: #F6F7FA;
   --surface: #FFFFFF;
-  --surface-alt: #EFECE4;
-  --primary: #1D3549;
-  --primary-dark: #142636;
-  --primary-mid: #27465F;
-  --accent: #C9A96E;
-  --accent-bg: rgba(201, 169, 110, 0.16);
-  --text: #1B232A;
-  --text-2: #49545E;
-  --text-3: #727D87;
-  --border: #E5E1D8;
+  --surface-alt: #EBF0F7;
+  --primary: #0B2147;
+  --primary-dark: #071631;
+  --primary-mid: #133166;
+  --accent: #C89223;
+  --accent-bg: rgba(221, 169, 58, 0.16);
+  --text: #0B2147;
+  --text-2: #3D3D3D;
+  --text-3: #6B7280;
+  --border: #E2E8F0;
   --radius: 12px;
-  --shadow: 0 10px 30px rgba(20, 38, 54, 0.06);
+  --shadow: 0 10px 30px rgba(15, 35, 66, 0.06);
   --max-w: 1140px;
 }
 
